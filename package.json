@@ -1,0 +1,24 @@
+{
+  "name": "storacha-api",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "setup": "tsx setup.ts",
+    "dev": "tsx watch index.ts"
+  },
+  "dependencies": {
+    "@storacha/client": "^1.8.15",
+    "@ucanto/principal": "^9.0.3",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "files-from-path": "^1.1.4",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
